@@ -46,9 +46,11 @@ Topic created.
 Building and running producer...
 EOF
 
+docker build -t vp-producer-fixed ./producer
+
 docker container run -d \
     --name producer \
     --net advanced-topics_confluent \
-    cnfltraining/vp-producer:v2
+    vp-producer-fixed
 
 echo "Producer up and running!"
